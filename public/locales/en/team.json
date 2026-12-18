@@ -1,0 +1,39 @@
+{
+    "title": "Our team",
+    "aragorn": {
+        "name": "Aragorn",
+        "role": "Swordsman"
+    },
+    "frodo": {
+        "name": "Frodo",
+        "role": "Ring-bearer"
+    },
+    "sam": {
+        "name": "Sam",
+        "role": "Gardener"
+    },
+    "gandalf": {
+        "name": "Gandalf",
+        "role": "Wizard"
+    },
+    "legolas": {
+        "name": "Legolas",
+        "role": "Archer"
+    },
+    "gimli": {
+        "name": "Gimli",
+        "role": "Dwarf"
+    },
+    "boromir": {
+        "name": "Boromir",
+        "role": "Captain of Gondor"
+    },
+    "merry": {
+        "name": "Merry",
+        "role": "Hobbit"
+    },
+    "pippin": {
+        "name": "Pippin",
+        "role": "Hobbit"
+    }
+}

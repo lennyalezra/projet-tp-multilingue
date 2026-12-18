@@ -1,0 +1,39 @@
+{
+    "title": "Govannas vín",
+    "aragorn": {
+        "name": "Aragorn",
+        "role": "Maethor"
+    },
+    "frodo": {
+        "name": "Frodo",
+        "role": "Perian i Corf"
+    },
+    "sam": {
+        "name": "Sam",
+        "role": "Perian i Sant"
+    },
+    "gandalf": {
+        "name": "Gandalf",
+        "role": "Ithron"
+    },
+    "legolas": {
+        "name": "Legolas",
+        "role": "Pengron"
+    },
+    "gimli": {
+        "name": "Gimli",
+        "role": "Nogoth"
+    },
+    "boromir": {
+        "name": "Boromir",
+        "role": "Hîr en-Gondor"
+    },
+    "merry": {
+        "name": "Merry",
+        "role": "Perian"
+    },
+    "pippin": {
+        "name": "Pippin",
+        "role": "Perian"
+    }
+}
